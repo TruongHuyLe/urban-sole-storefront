@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Urban Sole | Cửa hàng sneaker đa thương hiệu</title>
+  <meta name="theme-color" content="#18201c">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Đến nội dung</a>
+  <div class="offer">ADIDAS · NIKE · NEW BALANCE · ASICS · PUMA</div>
+  <header class="site-header">
+    <div class="navbar">
+      <button id="menu" class="mobile-menu icon-button" aria-label="Danh mục" aria-controls="navigation" aria-expanded="false"></button>
+      <a class="logo" href="/" aria-label="Urban Sole – Trang chủ">Urban<span>Sole</span><i aria-hidden="true"></i></a>
+      <nav id="navigation" class="navigation" aria-label="Danh mục chính"></nav>
+      <div class="tools">
+        <form class="search" role="search"><input name="q" type="search" placeholder="Tìm kiếm" aria-label="Tìm sản phẩm"><button class="icon-button" id="search-button" aria-label="Tìm kiếm"></button></form>
+        <button class="icon-button" id="favorites" aria-label="Sản phẩm yêu thích" aria-pressed="false"></button>
+        <button class="icon-button" id="account" aria-label="Đăng nhập"></button>
+        <button class="icon-button" id="bag" aria-label="Túi hàng"><span id="bag-count" hidden></span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <h1 id="hero-title">Lãnh địa<br>thể thao.</h1>
+        <p>Từ đường chạy đến sân đấu, tìm đôi giày phù hợp với cách bạn vận động.</p>
+        <a class="cta" href="#catalog">Khám phá tất cả giày <span aria-hidden="true">→</span></a>
+      </div>
+      <a class="hero-feature" href="#catalog" data-product="cw2288-111" aria-label="Xem Nike Air Force 1 ’07">
+        <img src="/images/nike-air-force.jpg" alt="" fetchpriority="high">
+        <span class="hero-caption"><span><strong>Nike Air Force 1 ’07</strong><small>Trắng · CW2288-111</small></span><span class="hero-arrow" aria-hidden="true">↗</span></span>
+      </a>
+    </section>
+    <section class="container" aria-labelledby="icons-heading">
+      <div class="section-heading"><h2 id="icons-heading">Mua theo thương hiệu</h2></div>
+      <div class="rail" id="collections"></div>
+    </section>
+    <section class="container catalog" id="catalog" aria-labelledby="catalog-heading" tabindex="-1">
+      <div class="section-heading"><h2 id="catalog-heading">Khám phá sản phẩm</h2></div>
+      <div class="catalog-controls">
+        <div class="filters" id="filters" role="group" aria-label="Lọc theo đối tượng và ưu đãi"></div>
+        <div class="catalog-selects">
+          <label>Nhu cầu <select id="sport"></select></label>
+          <label>Thương hiệu <select id="brand"></select></label>
+          <label>Sắp xếp <select id="sort"><option value="featured">Nổi bật</option><option value="asc">Giá tăng dần</option><option value="desc">Giá giảm dần</option></select></label>
+        </div>
+      </div>
+      <div class="catalog-meta">
+        <p id="results" aria-live="polite"></p>
+        <p class="price-note">Giá tham khảo · Xem nguồn trong chi tiết</p>
+      </div>
+      <div class="products" id="products"></div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="logo" href="/">Urban<span>Sole</span><i aria-hidden="true"></i></a><div><a href="#collections">Thương hiệu</a><a href="#catalog">Sản phẩm</a></div><p>Việt Nam · Túi hàng được lưu trên thiết bị này.</p></footer>
+  <dialog id="dialog" aria-labelledby="dialog-title"><form method="dialog"><button class="close" aria-label="Đóng">×</button></form><div id="dialog-content"></div></dialog>
+  <div id="notice" class="notice" role="status" hidden></div>
+</body>
+</html>

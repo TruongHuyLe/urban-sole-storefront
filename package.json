@@ -1,0 +1,16 @@
+{
+  "name": "urban-sole",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "start": "node server.mjs",
+    "seed:catalog": "node scripts/seed-catalog.mjs",
+    "test": "node --test",
+    "check": "node --check server.mjs && node --check public/app.js && node --check public/catalog.js && node --check public/sport-products.js && node --check products-api.mjs && node --check catalog-v1.mjs && node --check checkout-api.mjs"
+  },
+  "dependencies": {
+    "mongodb": "^6.22.0"
+  }
+}

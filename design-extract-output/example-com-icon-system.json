@@ -1,0 +1,26 @@
+{
+  "library": "unknown",
+  "confidence": 0,
+  "alternates": [],
+  "stats": {
+    "count": 1,
+    "strokeOnly": 0,
+    "fillOnly": 1,
+    "mixed": 0,
+    "avgStrokeWidth": 1.3,
+    "gridDistribution": {},
+    "roundedCapsFraction": 1
+  },
+  "signals": [
+    "fillDominant",
+    "roundedCaps"
+  ],
+  "icons": [
+    {
+      "class": "",
+      "grid": null,
+      "strokeWidth": 1.3,
+      "style": "fill"
+    }
+  ]
+}

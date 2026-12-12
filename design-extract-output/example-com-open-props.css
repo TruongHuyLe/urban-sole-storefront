@@ -1,0 +1,15 @@
+@layer base {
+  :root {
+    /* Neutrals */
+    --gray-0: #000000;
+    --gray-1: #eeeeee;
+
+    /* Spacing */
+    --size-1: 14px;
+    --size-2: 16px;
+    --size-3: 32px;
+    --size-4: 186px;
+    --size-5: 200px;
+    --size-6: 400px;
+  }
+}

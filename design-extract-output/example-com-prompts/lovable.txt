@@ -1,0 +1,12 @@
+Clone the design language of this landing page and build a fresh equivalent.
+Visual feel: flat. Tone: neutral · Headings: unknown
+Primary palette: #000000, #0000ee, #eeeeee.
+Typography: system-ui.
+Corner radius vocabulary: (none).
+Shadow vocabulary: (none).
+Page structure:
+- hero
+- features
+- social proof
+- cta
+- footer

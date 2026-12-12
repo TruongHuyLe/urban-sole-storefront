@@ -1,0 +1,43 @@
+:root {
+  /* Colors — Primary */
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #000000;
+  --color-neutral-100: #eeeeee;
+
+  /* Colors — Backgrounds */
+  --color-bg: #eeeeee;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #0000ee;
+
+  /* Semantic pairs */
+  --surface-page-bg: #eeeeee;
+  --surface-page-fg: #000000; /* 18.1:1 AAA */
+
+  /* Typography — Named scale */
+  --font-size-display: 16px;
+  --font-size-body: 14px;
+
+  /* Layout */
+  --container-width: 480px;
+  --container-gutter: 32px;
+  --section-rhythm: 32px;
+
+  /* Spacing */
+  --spacing-14: 14px;
+  --spacing-16: 16px;
+  --spacing-32: 32px;
+  --spacing-186: 186px;
+  --spacing-200: 200px;
+  --spacing-400: 400px;
+
+  /* Original Site Variables */
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}
